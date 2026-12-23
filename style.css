@@ -267,6 +267,10 @@ li + li { margin-top: 0.35rem; }
   border-radius: var(--radius);
 }
 .field { margin: 0 0 1.3rem; }
+.field-row { display: grid; gap: 0 1rem; }
+@media (min-width: 34rem) {
+  .field-row { grid-template-columns: 1fr 1fr; }
+}
 .field > label, fieldset legend {
   display: block;
   margin: 0 0 0.35rem;

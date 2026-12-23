@@ -133,18 +133,29 @@
     <p>Everyone who signs up gets the download and a licence key by email.</p>
 
     <!-- The form posts straight to the owner's Brevo form "Gigantomachy Beta Sign-up", with no script from Brevo.
-         It sends exactly the fields Brevo's own page for that form has (read 23-Dec-2026): EMAIL, PLATFORM[]
-         (Windows and/or MacOS), PHOTOSHOP_USE, SOURCE, Brevo's spam trap email_address_check (must stay empty)
+         It sends exactly the fields Brevo's own page for that form has (read 24-Dec-2026): FIRSTNAME, LASTNAME,
+         EMAIL, PLATFORM[] (Windows and/or MacOS), PHOTOSHOP_USE, SOURCE, Brevo's spam trap email_address_check (must stay empty)
          and locale. Do not rename them or add others. On success Brevo sends the browser to the redirect page set
          in Brevo (thanks.html); see docs/marketing/landing-page.md, section 3. -->
-    <form class="signup" id="signup-form" action="https://94a928cb.sibforms.com/serve/MUIFABHVZy-uPDOo6MU4vAO84yBn-0v9t-rbDtDvmWxE7yFcQTtApwhnxN-H-NzGTjhZjTSv-mIZBvbZCB1vE9Q9ErNJaTwIJWc45nRqyT8dy-SeOTy3edXWasooJpiBQaMgFtfnzajVsqn3_lDjbvKyT3mxdpo55HoCITNYtF2h2DK1Ll07Cb6i1wQz3hTd-mv3eN-HeZgcmYaIDw==" method="post" accept-charset="UTF-8">
+    <form class="signup" id="signup-form" action="https://94a928cb.sibforms.com/v2/serve/MUIFABHVZy-uPDOo6MU4vAO84yBn-0v9t-rbDtDvmWxE7yFcQTtApwhnxN-H-NzGTjhZjTSv-mIZBvbZCB1vE9Q9ErNJaTwIJWc45nRqyT8dy-SeOTy3edXWasooJpiBQaMgFtfnzajVsqn3_lDjbvKyT3mxdpo55HoCITNYtF2h2DK1Ll07Cb6i1wQz3hTd-mv3eN-HeZgcmYaIDw==" method="post" accept-charset="UTF-8">
+      <div class="field-row">
+        <div class="field">
+          <label for="firstname">First name</label>
+          <input type="text" id="firstname" name="FIRSTNAME" maxlength="200" autocomplete="given-name" required>
+        </div>
+        <div class="field">
+          <label for="lastname">Last name</label>
+          <input type="text" id="lastname" name="LASTNAME" maxlength="200" autocomplete="family-name" required>
+        </div>
+      </div>
+
       <div class="field">
         <label for="email">Email address</label>
         <input type="email" id="email" name="EMAIL" autocomplete="email" required spellcheck="false">
       </div>
 
       <fieldset>
-        <legend>Which computer would you test on?</legend>
+        <legend>On what OS will you be working?</legend>
         <p class="hint" id="platform-hint">Choose one or both.</p>
         <div class="choices">
           <label class="choice"><input type="checkbox" id="platform-windows" name="PLATFORM[]" value="Windows" aria-describedby="platform-hint"> Windows</label>
