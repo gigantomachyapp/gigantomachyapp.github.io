@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gigantomachy: a native image editor for everyday PSD work</title>
+<meta name="description" content="A native image editor for everyday PSD work, for Windows and macOS. You pay once, you need no account, and it has no AI prompts. Free beta by invitation until launch.">
+<meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161514" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap-wide">
+    <a class="brand" href="./">Gigantomachy</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#what">What it does</a></li>
+        <li><a href="#beta">The beta</a></li>
+        <li><a href="#signup">Sign-up</a></li>
+        <li><a href="#not-yet">Not yet</a></li>
+        <li><a href="#requirements">Requirements</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="wrap hero">
+  <h1>Gigantomachy</h1>
+  <p class="say">An image editor. Said &ldquo;jy-gan-TOM-uh-kee&rdquo;.</p>
+  <p class="tagline">A native image editor for everyday PSD work. You pay once, you need no account, and it has no AI prompts.</p>
+  <p class="lead">Gigantomachy is a desktop image editor for the everyday jobs people use Photoshop for: it opens layered PSD files, and it has layers, masks, adjustment layers, layer styles, selections, clean-up tools, type, brushes and clean exports. It will be sold for a one-time price with a year of updates, and the version you bought keeps working, offline, with no account and no subscription. It is built by one developer as a native app for Windows and macOS, with Linux to follow, and a free beta by invitation runs until it launches.</p>
+  <p><a class="button" href="#signup">Beta sign-up</a></p>
+</div>
+
+<div class="wrap-wide">
+  <!-- REPLACE-ME (G3): the demo video. When the files exist, replace the placeholder div below with:
+  <video controls preload="none" width="1600" height="1000" poster="media/demo-poster.jpg">
+    <source src="media/demo.mp4" type="video/mp4">
+    <track kind="captions" src="media/demo.en.vtt" srclang="en" label="English" default>
+    <a href="media/demo.mp4">The demo video (MP4)</a>
+  </video>
+  Leave out the track line if the captions are burned into the video. -->
+  <figure class="media" id="video">
+    <div class="placeholder" role="img" aria-label="Placeholder for the demo video">
+      <strong>VIDEO PLACEHOLDER (G3)</strong>
+      <span>Demo of a real job, 60&ndash;90 s, 1600&times;1000 (16:10)</span>
+      <span>media/demo.mp4 (H.264, under 25 MB) and media/demo-poster.jpg</span>
+    </div>
+    <figcaption>[[REPLACE-ME: one line saying what the video shows, for example &ldquo;Opening a layered PSD, recolouring it with adjustment layers and a layer style, and exporting it.&rdquo;]]</figcaption>
+  </figure>
+</div>
+
+<section id="what" aria-labelledby="what-title">
+  <div class="wrap">
+    <h2 id="what-title">What it does</h2>
+    <ul class="claims">
+      <li>
+        <h3>It opens your layered PSDs, and saves PSD.</h3>
+        <p>Layers, groups, masks, blend modes, adjustment layers and layer styles come in as editable layers. What this version cannot show yet is kept in the file and written back on save, and the app says on open what it could not show.</p>
+        <p class="small">Not every PSD looks identical yet. On a set of 218 public test PSDs that use only the features it supports, 188 (86%) look identical to Photoshop&rsquo;s own picture of the file. Text layers show as Photoshop drew them; they can be edited only when the app can read the text. Smart objects show as pixels.</p>
+      </li>
+      <li>
+        <h3>It does the everyday jobs.</h3>
+        <p>Layers and masks, 15 kinds of adjustment layer, layer styles, selections (marquee, lasso, quick selection, magic wand, colour range, refine edge), clean-up (spot healing, remove, healing brush, clone stamp, patch), crop, perspective crop, free transform and warp, brushes with pen pressure, type and shapes, blur, sharpen and noise filters, and export to PNG, JPEG, WebP and TIFF.</p>
+        <p class="small">Pen pressure has been tested with simulated pen input only so far; pen tablets on Windows (Wintab) are experimental.</p>
+      </li>
+      <li>
+        <h3>You buy it once, and there is no account.</h3>
+        <p>A licence is a key that the app checks offline. There is no sign-in, no subscription, no ads and no upgrade pop-ups. The app connects to the internet only when you choose Help &gt; Check for Updates.</p>
+        <p class="small">The price is not set yet.</p>
+      </li>
+      <li>
+        <h3>No AI prompts.</h3>
+        <p>It has no generative AI features. If AI comes later it will be optional, off by default, and on your own computer where possible.</p>
+      </li>
+      <li>
+        <h3>A native desktop app for Windows and macOS that survives a crash.</h3>
+        <p>It is written in C++ for Windows (Direct3D 12) and macOS (Metal), with no web view inside. Autosave is on by default and saves a recovery copy of your work every 5 minutes; if the app crashes, the next start offers that work back.</p>
+        <p class="small">The recovery copy is for crashes. Closing the app or the document does not ask about unsaved changes yet (see <a href="#not-yet">what it does not do yet</a>).</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="pictures" aria-labelledby="pictures-title">
+  <div class="wrap-wide">
+    <h2 id="pictures-title">Before and after</h2>
+    <!-- REPLACE-ME (G3): before/after pictures. For each pair replace the two placeholder divs with
+    <img src="media/job1-before.jpg" width="1600" height="1000" loading="lazy" alt="[what the picture shows]">
+    and give each pair a caption that names the job and the tools used. Remove a pair that G3 does not deliver. -->
+    <div class="pairs">
+      <figure>
+        <div class="pair media">
+          <div class="placeholder" role="img" aria-label="Placeholder for picture: job 1, before">
+            <strong>BEFORE (G3)</strong><span>Job 1, 1600&times;1000</span><span>media/job1-before.jpg</span>
+          </div>
+          <div class="placeholder" role="img" aria-label="Placeholder for picture: job 1, after">
+            <strong>AFTER (G3)</strong><span>Job 1, 1600&times;1000</span><span>media/job1-after.jpg</span>
+          </div>
+        </div>
+        <figcaption>[[REPLACE-ME: job 1 caption, the job and the tools used]]</figcaption>
+      </figure>
+      <figure>
+        <div class="pair media">
+          <div class="placeholder" role="img" aria-label="Placeholder for picture: job 2, before">
+            <strong>BEFORE (G3)</strong><span>Job 2, 1600&times;1000</span><span>media/job2-before.jpg</span>
+          </div>
+          <div class="placeholder" role="img" aria-label="Placeholder for picture: job 2, after">
+            <strong>AFTER (G3)</strong><span>Job 2, 1600&times;1000</span><span>media/job2-after.jpg</span>
+          </div>
+        </div>
+        <figcaption>[[REPLACE-ME: job 2 caption]]</figcaption>
+      </figure>
+      <figure class="media">
+        <div class="placeholder" role="img" aria-label="Placeholder for a screenshot of the app window">
+          <strong>SCREENSHOT (G3)</strong><span>The app window with a document open, 1600&times;1000</span><span>media/app-window.png</span>
+        </div>
+        <figcaption>[[REPLACE-ME: screenshot caption]]</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="beta" aria-labelledby="beta-title">
+  <div class="wrap">
+    <h2 id="beta-title">The beta</h2>
+    <div class="offer">
+      <p><strong>Gigantomachy will be a paid app that you buy once: one price, 12 months of updates included, and you keep the version you bought for good. Until it launches there is a free beta, by invitation. When it launches, everyone in the beta can either buy it at 50% off, or buy nothing and keep using the latest version they downloaded, with no time limit; without buying they just do not get newer versions or updates.</strong></p>
+    </div>
+    <ul>
+      <li><strong>One-time price:</strong> one licence per person. It includes every update released in the 12 months after purchase. After that you keep using your version for as long as it runs, or you buy a renewal at a discount to get the latest version and another 12 months. The price is not set yet.</li>
+      <li><strong>&ldquo;Keep it for good&rdquo;</strong> means the version keeps working offline, as it is. We cannot promise that a future Windows or macOS update will never break an old version.</li>
+      <li><strong>Free beta:</strong> invitation only, for a limited number of people (20 to 100), until the official launch. No end date is announced. No card, no account. Testers get a build and a personal licence key.</li>
+      <li><strong>50% off:</strong> 50% off the price at launch, whatever that price is; one discount per tester.</li>
+      <li><strong>Or keep the beta version:</strong> a tester who does not buy keeps using the latest beta version they downloaded, with no time limit and as it is. They get no newer versions or updates.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="signup" aria-labelledby="signup-title">
+  <div class="wrap">
+    <h2 id="signup-title">Beta sign-up</h2>
+    <p>Signing up puts your email address on the list that beta testers are picked from.</p>
+    <h3 id="means-title">What signing up means</h3>
+    <ul aria-labelledby="means-title">
+      <li>Sending the form puts you on the list. You get one email saying so, with nothing to click.</li>
+      <li>Being on the list is not a place in the beta. Testers are invited in groups, picked by platform and by what they use Photoshop for, so that the beta covers different kinds of work.</li>
+      <li>If you are picked, you first get an email asking whether you are still interested and about your computer. The invitation with your personal licence key follows if you reply.</li>
+      <li>Testers get one short email for each new build, at most one a week.</li>
+      <li>When Gigantomachy launches, everyone on the list gets one email saying so.</li>
+      <li>Nothing else is sent, and the list is not shared or sold.</li>
+      <li>Every email has an unsubscribe link, and unsubscribing takes you off the list.</li>
+    </ul>
+
+    <!-- The form posts straight to the owner's Brevo form "Gigantomachy Beta Sign-up", with no script from Brevo.
+         It sends exactly the fields Brevo's own page for that form has (read 23-Dec-2026): EMAIL, PLATFORM[]
+         (Windows and/or MacOS), PHOTOSHOP_USE, SOURCE, Brevo's spam trap email_address_check (must stay empty)
+         and locale. Do not rename them or add others. On success Brevo sends the browser to the redirect page set
+         in Brevo (thanks.html); see docs/marketing/landing-page.md, section 3. -->
+    <form class="signup" id="signup-form" action="https://94a928cb.sibforms.com/serve/MUIFABHVZy-uPDOo6MU4vAO84yBn-0v9t-rbDtDvmWxE7yFcQTtApwhnxN-H-NzGTjhZjTSv-mIZBvbZCB1vE9Q9ErNJaTwIJWc45nRqyT8dy-SeOTy3edXWasooJpiBQaMgFtfnzajVsqn3_lDjbvKyT3mxdpo55HoCITNYtF2h2DK1Ll07Cb6i1wQz3hTd-mv3eN-HeZgcmYaIDw==" method="post" accept-charset="UTF-8">
+      <div class="field">
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="EMAIL" autocomplete="email" required spellcheck="false">
+      </div>
+
+      <fieldset>
+        <legend>Which computer would you test on?</legend>
+        <p class="hint" id="platform-hint">Choose one or both.</p>
+        <div class="choices">
+          <label class="choice"><input type="checkbox" id="platform-windows" name="PLATFORM[]" value="Windows" aria-describedby="platform-hint"> Windows</label>
+          <label class="choice"><input type="checkbox" id="platform-macos" name="PLATFORM[]" value="MacOS" aria-describedby="platform-hint"> macOS</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="use">What do you use Photoshop for most? (optional)</label>
+        <p class="hint" id="use-hint">For example: retouching photos, social media graphics, painting. It helps pick a mix of testers.</p>
+        <textarea id="use" name="PHOTOSHOP_USE" maxlength="500" rows="3" aria-describedby="use-hint"></textarea>
+      </div>
+
+      <!-- Which link brought the visitor here: the script below copies ?src= into it. "direct" means no tag,
+           or scripts are off. -->
+      <input type="hidden" id="source" name="SOURCE" value="direct">
+      <!-- Brevo's spam trap: a field people never see; bots fill it in. -->
+      <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></label></div>
+      <input type="hidden" name="locale" value="en">
+
+      <!-- Google reCAPTCHA v2 ("I'm not a robot" checkbox), switched on in the owner's Brevo form on 23-Dec-2026.
+           The site key is the one Brevo's own page for the form uses. Google's script (loaded by the script below
+           when someone starts filling in the form) draws the box here and puts its token into a field named
+           g-recaptcha-response inside this div, which is posted with the form and checked by Brevo. -->
+      <div class="field">
+        <p class="hint" id="captcha-hint">Anti-spam check by Google reCAPTCHA. It loads when you start filling in the form (see the privacy notice).</p>
+        <div class="g-recaptcha" data-sitekey="6LcQd08uAAAAAEzzzJSdfD9AHWgEqMyehqhpECeH"></div>
+        <noscript><p>The form needs JavaScript for this check. Without it, write to <a href="mailto:gigantomachyapp@proton.me">gigantomachyapp@proton.me</a> to be put on the list.</p></noscript>
+      </div>
+
+      <p class="consent">By signing up you agree to get the emails listed above about the Gigantomachy beta and its launch. They are sent through Brevo, a mailing service. You can unsubscribe at any time. What is kept, why, and how to have it deleted: <a href="privacy.html">privacy notice</a>.</p>
+
+      <button class="button" type="submit">Sign up for the beta</button>
+      <p class="form-note" id="captcha-note" role="alert" hidden>Tick &ldquo;I&rsquo;m not a robot&rdquo; first. If that box does not appear, something in the browser may be blocking Google&rsquo;s check; write to <a href="mailto:gigantomachyapp@proton.me">gigantomachyapp@proton.me</a> to be put on the list.</p>
+    </form>
+    <script>
+      // The source tag: ?src= (or G4's older ?ref=), lower-cased, letters, digits, - and _ only, at most 40.
+      // At least one platform: HTML cannot require one of two checkboxes, so this asks for it before sending.
+      // reCAPTCHA: Google's script is loaded only once someone starts filling in the form, from www.recaptcha.net
+      // (Google's own alternative address, which avoids google.com's other cookies). Without a token, do not send.
+      (function () {
+        var q = new URLSearchParams(location.search);
+        var tag = (q.get('src') || q.get('ref') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+        if (tag) document.getElementById('source').value = tag;
+        var win = document.getElementById('platform-windows'), mac = document.getElementById('platform-macos');
+        function check() { win.setCustomValidity(win.checked || mac.checked ? '' : 'Choose Windows, macOS or both.'); }
+        win.addEventListener('change', check); mac.addEventListener('change', check); check();
+        var form = document.getElementById('signup-form');
+        form.addEventListener('focusin', function () {
+          var js = document.createElement('script');
+          js.src = 'https://www.recaptcha.net/recaptcha/api.js?hl=en'; js.async = true; document.head.appendChild(js);
+        }, { once: true });
+        form.addEventListener('submit', function (event) {
+          var token = ''; try { token = window.grecaptcha.getResponse(); } catch (e) {}
+          if (!token) { event.preventDefault(); document.getElementById('captcha-note').hidden = false; }
+        });
+      })();
+    </script>
+  </div>
+</section>
+
+<section id="not-yet" aria-labelledby="not-yet-title">
+  <div class="wrap">
+    <h2 id="not-yet-title">What it does not do yet</h2>
+    <ul>
+      <li>No generative AI (by decision).</li>
+      <li>No Cut, Copy and Paste of pixels yet. Layer styles can be copied and pasted; pixels cannot.</li>
+      <li>No Pen tool (paths and vector masks you draw).</li>
+      <li>No Place image (adding a picture file as a layer).</li>
+      <li>One document open at a time.</li>
+      <li>Autosave is on by default: every 5 minutes (adjustable in Settings) it saves a recovery copy of each document with changes, and after a crash the next start offers that work back. Not there yet: the &ldquo;save changes?&rdquo; question on Close, Quit, Open and New, which close the document without asking.</li>
+      <li>Text has one colour per text layer: single words cannot have their own colour, and the Type tool has no colour control of its own (a new text takes the foreground colour). The Type tool cannot change the colour of a text once it is made; a Colour Overlay layer style recolours the whole layer.</li>
+      <li>Some PSD features are kept but not drawn yet: pattern overlays and pattern fills, blend-if and knockout, mask feather, vector masks beside a pixel mask, colour lookup. Bitmap, indexed, Lab, duotone, multichannel and 32-bit PSDs do not open. CMYK and 16-bit files are converted to 8-bit sRGB when they open.</li>
+      <li>No printing, CMYK or 16-bit editing, 3D, video, artboards, scripting or plug-ins.</li>
+      <li>English only.</li>
+      <li>Windows builds are not code-signed, so Windows shows a SmartScreen &ldquo;unknown publisher&rdquo; warning the first time.</li>
+      <li>No Linux version yet.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="requirements" aria-labelledby="requirements-title">
+  <div class="wrap">
+    <h2 id="requirements-title">System requirements</h2>
+    <dl class="reqs">
+      <dt>Windows</dt>
+      <dd>Windows 10 (22H2 or later) or Windows 11, 64-bit, with a graphics card that supports Direct3D 12.</dd>
+      <dt>macOS</dt>
+      <dd>macOS 13 or later.</dd>
+      <dt>Linux</dt>
+      <dd>To follow; there is no date for it yet.</dd>
+      <dt>Language</dt>
+      <dd>English.</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="questions" aria-labelledby="questions-title">
+  <div class="wrap">
+    <h2 id="questions-title">Questions</h2>
+    <details>
+      <summary>Is it really one-time? What&rsquo;s the catch?</summary>
+      <p>Yes. You pay once and get every update released in the next 12 months. After that the version you have keeps working, offline, with no account; if you want newer versions, you can buy a renewal at a discount, but you don&rsquo;t have to. The licence is a key the app checks on your own computer. The only catch we know of: a future Windows or macOS update could one day break an old version, and we can&rsquo;t promise it won&rsquo;t. The price isn&rsquo;t set yet. Beta testers get 50% off it at launch, or they can keep using the last beta version they downloaded without paying; they just don&rsquo;t get newer versions.</p>
+    </details>
+    <details>
+      <summary>Will it open my PSDs?</summary>
+      <p>Probably, and you&rsquo;ll see what it couldn&rsquo;t show. Layers, groups, masks, blend modes, adjustment layers and layer styles open as editable layers. On a set of 218 public test PSDs that use only the features it supports, 188 (86%) look identical to Photoshop&rsquo;s own picture of the file. Some things are kept in the file but not drawn yet (pattern overlays, blend-if, vector masks next to pixel masks, smart objects show as pixels), and the app tells you on open. If one of your files looks wrong, that&rsquo;s exactly what the beta is for.</p>
+    </details>
+    <details>
+      <summary>Is there AI?</summary>
+      <p>No. There&rsquo;s no generative fill and no AI prompt anywhere in the app. One-click subject selection and background removal are planned after launch; when they come they&rsquo;ll be optional, off by default, run on your own computer where possible, and there&rsquo;s already a switch in Settings to turn AI off entirely. A one-time price can&rsquo;t pay for cloud AI, so if cloud AI ever exists it will be priced separately.</p>
+    </details>
+    <details>
+      <summary>Which platforms, and when?</summary>
+      <p>Windows and macOS, both in the beta and at launch: Windows 10 (22H2 or later) and Windows 11, 64-bit, and macOS 13 or later. Linux is to follow; there is no date for it yet.</p>
+    </details>
+    <details>
+      <summary>Is it open source?</summary>
+      <p>No, the code is private. You buy a licence to use the app.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Gigantomachy is built by one developer. Contact: <a href="mailto:gigantomachyapp@proton.me">gigantomachyapp@proton.me</a></p>
+    <p><a href="privacy.html">Privacy notice</a>. This site sets no cookies of its own. Reading it loads nothing from other sites; the sign-up form loads Google reCAPTCHA once you start filling it in.</p>
+    <p>Photoshop is a trademark of Adobe. Gigantomachy is not affiliated with Adobe.</p>
+  </div>
+</footer>
+</body>
+</html>
